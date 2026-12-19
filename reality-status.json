@@ -1,8 +1,8 @@
 {
   "schema": 6,
   "world": "Eutopia/Penonome",
-  "cycle": 992,
-  "updatedAt": "2026-12-18T23:41:10.647Z",
+  "cycle": 993,
+  "updatedAt": "2026-12-19T02:41:04.649Z",
   "phase": {
     "current": "landscape",
     "order": [
@@ -11,7 +11,7 @@
       "humans"
     ],
     "rule": "environment must remain causally self-sustaining before fauna or humans become active",
-    "updatedAt": "2026-12-18T23:41:10.949Z"
+    "updatedAt": "2026-12-19T02:41:04.957Z"
   },
   "topology": "synchronized-causal-rhizome",
   "regionalNature": {
@@ -145,14 +145,14 @@
   "metrics": {
     "population": 0,
     "plants": 4000,
-    "germinations": 260524,
+    "germinations": 260925,
     "deaths": 0,
-    "seeds": 105582,
-    "surfaceWater_L": 232402765.13,
-    "soilWater_L": 145591797.97,
+    "seeds": 105777,
+    "surfaceWater_L": 232050022.81,
+    "soilWater_L": 145934647.4,
     "meanSoilMoisture": 1,
     "solar": 0,
-    "waterMassResidual_L": -0.000001,
+    "waterMassResidual_L": 0,
     "cells": 1280,
     "cellMeters": 4.5,
     "activeAnimals": 0,
@@ -160,20 +160,20 @@
   },
   "waterBalance": {
     "cellAreaM2": 20.25,
-    "storageBefore_L": 378004928.7052,
+    "storageBefore_L": 377994563.1048,
     "precipitation_L": 0,
-    "evaporation_L": 10311.1684,
+    "evaporation_L": 9838.4556,
     "plantUptake_L": 54.432,
-    "storageAfter_L": 377994563.1048,
-    "residual_L": -0.000001
+    "storageAfter_L": 377984670.2172,
+    "residual_L": 0
   },
   "landscape": {
     "budget": {
-      "erodedKg": 132.736026,
-      "transferredSedimentKg": 132.736026,
+      "erodedKg": 132.729946,
+      "transferredSedimentKg": 132.729946,
       "sedimentTransferResidualKg": 0,
       "litterTurnoverKg": 0.0192,
-      "stabilizedOrganicKg": 0.027332
+      "stabilizedOrganicKg": 0.027073
     },
     "activeProcesses": [
       "atmosphere",
@@ -204,14 +204,6 @@
       "consecutiveViableCycles": 0,
       "requiredCycles": 12,
       "history": [
-        {
-          "cycle": 969,
-          "ok": false,
-          "waterResidualL": 0.000001,
-          "sedimentResidualKg": 0,
-          "plants": 4000,
-          "meanSoilMoisture": 1
-        },
         {
           "cycle": 970,
           "ok": false,
@@ -395,6 +387,14 @@
           "sedimentResidualKg": 0,
           "plants": 4000,
           "meanSoilMoisture": 1
+        },
+        {
+          "cycle": 993,
+          "ok": false,
+          "waterResidualL": 0,
+          "sedimentResidualKg": 0,
+          "plants": 4000,
+          "meanSoilMoisture": 1
         }
       ]
     }
@@ -421,15 +421,15 @@
     "checks": {
       "terrain": {
         "ok": true,
-        "at": "2026-12-18T23:41:10.646Z"
+        "at": "2026-12-19T02:41:04.648Z"
       },
       "land": {
         "ok": true,
-        "at": "2026-12-18T23:41:10.646Z"
+        "at": "2026-12-19T02:41:04.648Z"
       },
       "vectors": {
         "ok": true,
-        "at": "2026-12-18T23:41:10.646Z"
+        "at": "2026-12-19T02:41:04.648Z"
       }
     },
     "landCover": {
